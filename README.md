@@ -60,7 +60,7 @@ proje/
 ## ⚙️ Kurulum
 
 ```bash
-git clone <(https://github.com/sevvalok/Teslimat-suresi-tahminleme/tree/main)>
+git clone https://github.com/sevvalok/Teslimat-suresi-tahminleme.git
 cd proje
 python3 -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
